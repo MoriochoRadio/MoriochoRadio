@@ -3,7 +3,7 @@
 🇰🇷 한국어 · 🇬🇧 [English](README.en.md)
 
 **병원전산 · 의료IT 소프트웨어를 지향하는 개발자**를 준비하고 있습니다. Java · Spring Boot 백엔드가 중심입니다.<br>
-건양대학교 의료IT공학과 2027년 2월 졸업 예정 (학점 4.30 / 4.5) · AI와 자바(Spring) 풀스택 과정 7기 수강 중 (2026.06 ~ 12, 952시간)
+건양대학교 의료IT공학과 2027년 2월 졸업 예정 (학점 4.3 / 4.5) · AI와 자바(Spring) 풀스택 과정 7기 수강 중 (2026.06 ~ 12, 952시간)
 
 📧 **kim.taekyoung.dev@gmail.com**
 
@@ -35,7 +35,7 @@
 | **기간 · 인원 · 역할** | 2026.10.28 ~ 11.18 (3주) · 4인 · AI와 자바(Spring) 풀스택 과정 팀 프로젝트 · **백엔드 담당** · GitHub 관리 · DB 설계 · 화면용 API — AI 수집 · 화면 개선에도 참여 |
 | **기술 스택** | Java · Spring Boot · MyBatis · MariaDB · Spring Security(JWT) · Docker · Flyway |
 | **주요 특징** | 화면용 API(기사 · 종목 · 회원 · 게시판) · 로그인(JWT). Docker Compose와 Flyway로 팀원 4명의 DB를 한 줄 실행으로 똑같이 맞춤(MariaDB 11.8.9 패치 버전 고정 · 수업용 DB와 겹치지 않게 포트 3308 · 테이블 변경은 번호 파일 V1 ~ V18) |
-| **리뷰** | 1차 피드백에서 실무 멘토님이 비용과 판단 기준을 짚어 주셔서, 모든 선택에 근거와 비용을 따져야 함을 배웠습니다. 그 뒤로 결정마다 이유와 대안을 문서로 남겼고, 한계와 다음 단계(수집기 클라우드 이전 · 사람 검수 확대)도 결과보고서와 발표 자료에 정리했습니다. |
+| **리뷰** | 1차 피드백에서 실무 멘토님이 비용과 판단 기준을 짚어 주셔서, 모든 선택에 근거와 비용을 따져야 함을 배웠습니다. 그 뒤로는 결정마다 이유와 검토한 대안을 더 꼼꼼히 남겼고, 한계와 다음 단계(수집기 클라우드 이전 · 사람 검수 확대)도 결과보고서와 발표 자료에 정리했습니다. |
 | **코드** | **[newstalk](https://github.com/MoriochoRadio/newstalk)** |
 
 ### 2. SEED — AI 기반 정자 자동 탐지 및 형태 · 운동성 통합 분석 시스템
@@ -56,8 +56,8 @@
 | **기획 의도** | 환자가 자기 CT를 3D로 직접 보고 이해할 수 있게 하자 |
 | **기간 · 인원 · 역할** | 2025.03 ~ 11 (두 학기 · 28주) · 1학기 6인 · 2학기 5인 · 전공 수업(융합설계) · **1학기 PM** + CT 데이터 수집 · 전처리 참여 → **2학기 QA**(품질 · 위험 · 시험) |
 | **기술 스택** | Python · PyTorch · pydicom · trimesh · PyQt6 · MS Project |
-| **주요 특징** | 1학기: MS Project로 일정 · 담당 · 기한 관리, CT 영상(DICOM) → 3D 모델 전처리 참여 · 2학기: 품질관리 · 위험관리 계획서 작성, 화면 기능 12항목 시험, 모델 성능 수치 확인 · 교내 프로젝트 경진대회 대상(2025.12) · 설계교과목 성과전시회 우수상(2025-1, PM을 맡은 학기) |
-| **리뷰** | 1학기 PM으로는 시간이 적어 AI 정확도와 처리 로직을 먼저 챙기고 디자인은 뒤로 넘기며 무엇을 미룰지부터 정하는 법을, 2학기 QA로는 쓰는 사람의 눈으로 시험하는 법을 배웠습니다. 1학기 발표에서 밝힌 '결절 없음' 데이터 부족은 팀이 2학기 목표로 삼아 이어 갔습니다. |
+| **주요 특징** | 1학기: MS Project로 일정 · 담당 · 기한 관리, CT 영상(DICOM) → 3D 모델 전처리 참여 · 2학기: 품질관리 · 위험관리 계획서 작성, 화면 기능 12항목 시험, 모델 성능 수치 확인 · 학생설계융합수업 경진대회 대상(2025.12) · 설계교과목 성과전시회 우수상(2025-1, PM을 맡은 학기) |
+| **리뷰** | 1학기 PM으로는 시간이 적어 AI 정확도와 처리 로직을 먼저, 디자인은 그다음으로 두며 중요도를 따져 일정을 짜는 법을, 2학기 QA로는 쓰는 사람의 눈으로 시험하는 법을 배웠습니다. |
 | **코드** | **[AILungandLiver](https://github.com/MoriochoRadio/AILungandLiver)** (2025-2) · [LungCT3DNoduleAI](https://github.com/MoriochoRadio/LungCT3DNoduleAI) (2025-1) |
 
 ---
@@ -78,8 +78,8 @@
 - **논문(제1저자 2편)**
   - KKITS 2026 학술대회 — *Practical Domain Adaptation for Computer-Aided Sperm Analysis: Quality-Aware Video Normalization and Augmentation-Based Morphology Classification* (SEED)
   - 대한전자공학회 2025 추계학술대회 — AI 식품 비전검사기를 위한 데이터 수집 설계와 구현: 건빵 사례 연구
-- **수상** — 교내 프로젝트(DYC) 경진대회 **대상**(L-POT, 2025.12) · AI × Design Thinking 캠프 **금상**(2025.06) · 설계교과목 성과전시회 우수상 3회(MedQueue · L-POT · SEED) · 병원임상데이터 AI 기초 교육 장려상(2025.07)
-- **자격** — 정보처리기사 · TOEIC 905점 · 네이버클라우드 자격(NCA) · TOPCIT 수준 3 · 빅데이터실무활용능력 1급
+- **수상** — 학생설계융합수업(DYC) 경진대회 **대상**(L-POT, 2025.12) · AI × Design Thinking 캠프 **금상**(2025.06) · 설계교과목 성과전시회 우수상 3회(MedQueue · L-POT · SEED) · 병원임상데이터 AI 기초 교육 장려상(2025.07)
+- **자격** — 정보처리기사 · SQLD(63회 가채점 합격 · 2026.12.04 발표 예정) · TOEIC 905점 · 네이버클라우드 자격(NCA) · TOPCIT 수준 3 · 빅데이터실무활용능력 1급
 
 ---
 
@@ -89,11 +89,11 @@
 
 | 저장소 | 내용 |
 |---|---|
-| [Spring Boot 게시판](https://github.com/MoriochoRadio/web-study-notes/tree/main/Back_end/web_edu_project/10_login_board_springboot) · [검증 기록](https://github.com/MoriochoRadio/web-study-notes/blob/main/Back_end/sync-validation-2026-10-12.md) | 수업 게시판에 개선 과제 5건(작성자 권한 · 첨부 수정 · 설정 분리 · 생성자 주입 · 로깅)을 AI 코딩 도구와 함께 적용하고, 임시 회원 2명으로 타인 글 수정 · 삭제 차단과 트랜잭션 롤백을 로컬 DB에서 실행해 확인 |
+| [Spring Boot 게시판](https://github.com/MoriochoRadio/web-study-notes/tree/main/Back_end/web_edu_project/10_login_board_springboot) · [검증 기록](https://github.com/MoriochoRadio/web-study-notes/blob/main/Back_end/sync-validation-2026-10-12.md) | 수업 게시판에 개선 과제 5건(작성자 권한 · 첨부 수정 · 설정 분리 · 생성자 주입 · 로깅)을 적용하고, 임시 회원 2명으로 타인 글 수정 · 삭제 차단과 트랜잭션 롤백을 로컬 DB에서 실행해 확인 |
 | [web-study-notes](https://github.com/MoriochoRadio/web-study-notes) · [대시보드](https://moriochoradio.github.io/web-study-notes/) | 수업 코드 · 복습 카드 · 코딩테스트 풀이와 검증을 날짜별로 정리한 학습 기록 |
 | [java-texas-holdem](https://github.com/MoriochoRadio/java-texas-holdem) | Java 클래스 · 컬렉션 · 인터페이스로 구현한 2인용 텍사스 홀덤. 7장 중 최강 5장 판정 로직, AI 활용 일지, 코드 리뷰 기록 |
 
-그 밖의 교육: 네이버클라우드 아카데미 3기(2025.12, 5일 / 40시간) · GitHub 활용 사물인터넷 프로그래밍 캠프(2025.11, 4일) · 병원임상데이터 활용 AI 기초 교육(2025.07, 5일) · AI × Design Thinking 캠프(2025.06, 4일 / 32시간)
+그 밖의 교육: 네이버클라우드 아카데미 3기(2025.12, 40시간) · GitHub 활용 사물인터넷 프로그래밍 캠프(2025.11, 32시간) · 병원임상데이터 활용 AI 기초 교육(2025.07, 40시간) · AI × Design Thinking 캠프(2025.06, 32시간)
 
 <details>
 <summary><b>학습 아카이브</b></summary>
@@ -110,7 +110,7 @@
 <details>
 <summary><b>개인 프로젝트 · 공모전</b></summary>
 
-AI 코딩 도구와 함께 만들어 운영해 온 개인 프로젝트와 공모전 제출물입니다.
+만들어 운영해 온 개인 프로젝트와 공모전 제출물입니다.
 
 | 저장소 | 내용 |
 |---|---|

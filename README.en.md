@@ -3,7 +3,7 @@
 🇰🇷 [한국어](README.md) · 🇬🇧 English
 
 Preparing to work as a **software developer for hospital information systems and medical IT**, with Java · Spring Boot backend as my core.<br>
-Dept. of Medical IT Engineering, Konyang University — expected graduation Feb 2027 (GPA 4.30 / 4.5) · AI & Java (Spring) Full-Stack Course, 7th cohort (Jun–Dec 2026, 952 hours)
+Dept. of Medical IT Engineering, Konyang University — expected graduation Feb 2027 (GPA 4.3 / 4.5) · AI & Java (Spring) Full-Stack Course, 7th cohort (Jun–Dec 2026, 952 hours)
 
 📧 **kim.taekyoung.dev@gmail.com**
 
@@ -35,7 +35,7 @@ Now I am building the skills to make service backends with Java, Spring Boot and
 | **Period · team · role** | Oct 28 – Nov 18, 2026 (3 weeks) · 4 people · team project of the AI & Java (Spring) Full-Stack Course · **backend lead**, GitHub management, DB design, screen APIs — also helped with AI collection and screens |
 | **Stack** | Java · Spring Boot · MyBatis · MariaDB · Spring Security (JWT) · Docker · Flyway |
 | **Highlights** | Screen APIs (articles, stocks, members, board) · login (JWT). With Docker Compose and Flyway, all four members get the same DB with one command (MariaDB 11.8.9 pinned to the patch version, port 3308 to avoid the class DB, table changes as numbered files V1–V18) |
-| **Review** | After the first review, our industry mentor pointed out cost and decision criteria, and I learned that every choice needs evidence and a cost check. From then on I recorded the reason and alternatives for each decision, and put the limits and next steps (moving the collector to the cloud, more human review) in the final report and presentation. |
+| **Review** | After the first review, our industry mentor pointed out cost and decision criteria, and I learned that every choice needs evidence and a cost check. From then on I recorded the reason and the alternatives considered for each decision more thoroughly, and put the limits and next steps (moving the collector to the cloud, more human review) in the final report and presentation. |
 | **Code** | **[newstalk](https://github.com/MoriochoRadio/newstalk)** |
 
 ### 2. SEED — AI sperm detection with integrated morphology and motility analysis
@@ -56,8 +56,8 @@ Now I am building the skills to make service backends with Java, Spring Boot and
 | **Why** | Let patients see and understand their own CT in 3D |
 | **Period · team · role** | Mar–Nov 2025 (two semesters, 28 weeks) · 6 people, then 5 · major course · **semester 1: PM** + CT data collection, helped with preprocessing → **semester 2: QA** (quality, risk, testing) |
 | **Stack** | Python · PyTorch · pydicom · trimesh · PyQt6 · MS Project |
-| **Highlights** | Semester 1: schedule, assignments and deadlines in MS Project; helped turn CT (DICOM) into 3D models · Semester 2: wrote the quality and risk management plans, tested 12 screen functions, checked the model's reported figures · grand prize, campus project competition (Dec 2025) · excellence award, design-course showcase (2025-1, my PM semester) |
-| **Review** | As PM with little time, I put AI accuracy and processing logic first and pushed design back — learning to decide first what to postpone; as QA I learned to test through the user's eyes. The lack of "no nodule" data, reported in the semester-1 presentation, became the team's goal for semester 2. |
+| **Highlights** | Semester 1: schedule, assignments and deadlines in MS Project; helped turn CT (DICOM) into 3D models · Semester 2: wrote the quality and risk management plans, tested 12 screen functions, checked the model's reported figures · grand prize, Student-Designed Convergence Course (DYC) competition (Dec 2025) · excellence award, design-course showcase (2025-1, my PM semester) |
+| **Review** | As PM with little time, I put AI accuracy and processing logic first and design after it — learning to plan the schedule by weighing priorities; as QA I learned to test through the user's eyes. |
 | **Code** | **[AILungandLiver](https://github.com/MoriochoRadio/AILungandLiver)** (2025-2) · [LungCT3DNoduleAI](https://github.com/MoriochoRadio/LungCT3DNoduleAI) (2025-1) |
 
 ---
@@ -78,8 +78,8 @@ Now I am building the skills to make service backends with Java, Spring Boot and
 - **Papers (first author, 2)**
   - KKITS 2026 conference — *Practical Domain Adaptation for Computer-Aided Sperm Analysis: Quality-Aware Video Normalization and Augmentation-Based Morphology Classification* (SEED)
   - IEIE 2025 Fall Conference — Data collection design and implementation for an AI food vision inspector: a hardtack case study
-- **Awards** — Grand prize, campus (DYC) project competition (L-POT, Dec 2025) · Gold, AI × Design Thinking Camp (Jun 2025) · excellence award at the design-course showcase three times (MedQueue, L-POT, SEED) · encouragement award, hospital clinical data AI basics course (Jul 2025)
-- **Certifications** — Engineer Information Processing · TOEIC 905 · NAVER Cloud Platform Certified Associate · TOPCIT level 3 · Big Data Practical Skills level 1
+- **Awards** — Grand prize, Student-Designed Convergence Course (DYC) competition (L-POT, Dec 2025) · Gold, AI × Design Thinking Camp (Jun 2025) · excellence award at the design-course showcase three times (MedQueue, L-POT, SEED) · encouragement award, hospital clinical data AI basics course (Jul 2025)
+- **Certifications** — Engineer Information Processing · SQLD (provisional self-score pass, round 63 · results Dec 4, 2026) · TOEIC 905 · NAVER Cloud Platform Certified Associate · TOPCIT level 3 · Big Data Practical Skills level 1
 
 ---
 
@@ -89,11 +89,11 @@ Now I am building the skills to make service backends with Java, Spring Boot and
 
 | Repository | What it is |
 |---|---|
-| [Spring Boot board](https://github.com/MoriochoRadio/web-study-notes/tree/main/Back_end/web_edu_project/10_login_board_springboot) · [verification notes](https://github.com/MoriochoRadio/web-study-notes/blob/main/Back_end/sync-validation-2026-10-12.md) | Applied a five-item improvement assignment (author permissions, attachment edits, config separation, constructor injection, logging) to the class board with an AI coding assistant, and verified with two test accounts on a local DB that others' posts cannot be edited or deleted and that transactions roll back |
+| [Spring Boot board](https://github.com/MoriochoRadio/web-study-notes/tree/main/Back_end/web_edu_project/10_login_board_springboot) · [verification notes](https://github.com/MoriochoRadio/web-study-notes/blob/main/Back_end/sync-validation-2026-10-12.md) | Applied a five-item improvement assignment (author permissions, attachment edits, config separation, constructor injection, logging) to the class board, and verified with two test accounts on a local DB that others' posts cannot be edited or deleted and that transactions roll back |
 | [web-study-notes](https://github.com/MoriochoRadio/web-study-notes) · [dashboard](https://moriochoradio.github.io/web-study-notes/) | Class code, review cards and verified coding-test solutions, organized by date |
 | [java-texas-holdem](https://github.com/MoriochoRadio/java-texas-holdem) | Two-player Texas Hold'em with Java classes, collections and interfaces; best-5-of-7 hand evaluation, AI usage log, code review notes |
 
-Other training: NAVER Cloud Academy, 3rd cohort (Dec 2025, 5 days / 40 h) · GitHub IoT programming camp (Nov 2025, 4 days) · hospital clinical data AI basics (Jul 2025, 5 days) · AI × Design Thinking Camp (Jun 2025, 4 days / 32 h)
+Other training: NAVER Cloud Academy, 3rd cohort (Dec 2025, 40 h) · GitHub IoT programming camp (Nov 2025, 32 h) · hospital clinical data AI basics (Jul 2025, 40 h) · AI × Design Thinking Camp (Jun 2025, 32 h)
 
 <details>
 <summary><b>Learning archive</b></summary>
@@ -110,7 +110,7 @@ Course and self-study work kept as it was:
 <details>
 <summary><b>Personal projects · competitions</b></summary>
 
-Personal projects built and run with AI coding tools, and competition submissions.
+Personal projects I built and run, and competition submissions.
 
 | Repository | What it is |
 |---|---|
