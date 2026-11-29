@@ -32,9 +32,9 @@ Now I am building the skills to make service backends with Java, Spring Boot and
 | | |
 |---|---|
 | **Why** | There are too many articles, and a stock tag alone does not tell you why an article is about that stock |
-| **Period · team · role** | Oct 28 – Nov 18, 2026 (3 weeks) · 4 people · team project of the AI & Java (Spring) Full-Stack Course · **backend lead**, GitHub management, DB design, screen APIs — also helped with AI collection and screens |
+| **Period · team · role** | Oct 28 – Nov 18, 2026 (3 weeks) · 4 people · team project of the AI & Java (Spring) Full-Stack Course at Hankyung.com IT Education Center · **backend lead**, GitHub management, DB design, screen APIs — also helped with AI collection and screens |
 | **Stack** | Java · Spring Boot · MyBatis · MariaDB · Spring Security (JWT) · Docker · Flyway |
-| **Highlights** | Screen APIs (articles, stocks, members, board) · login (JWT). With Docker Compose and Flyway, all four members get the same DB with one command (MariaDB 11.8.9 pinned to the patch version, port 3308 to avoid the class DB, table changes as numbered files V1–V18) |
+| **Highlights** | Screen APIs (articles, stocks, members, board) · login (JWT). With Docker Compose and Flyway, all four members get the same DB with one command (MariaDB 11.8.9 pinned to the patch version, port 3308 to avoid the class DB, table changes as numbered files V1–V18) · automatic checks before merging with GitHub Actions |
 | **Review** | After the first review, our industry mentor pointed out cost and decision criteria, and I learned that every choice needs evidence and a cost check. From then on I recorded the reason and the alternatives considered for each decision more thoroughly, and put the limits and next steps (moving the collector to the cloud, more human review) in the final report and presentation. |
 | **Code** | **[newstalk](https://github.com/MoriochoRadio/newstalk)** |
 
@@ -43,9 +43,9 @@ Now I am building the skills to make service backends with Java, Spring Boot and
 | | |
 |---|---|
 | **Why** | Automate sperm reading, which varies by examiner and takes a long time, from a single video |
-| **Period · team · role** | Mar–Jun 2026 (15 weeks) · 5 people · capstone course · **built the first version from sperm detection to the web server**, which the team then extended · in the team: morphology analysis and integration (shared) |
+| **Period · team · role** | Mar–Jun 2026 (15 weeks) · 5 people · capstone course · **built the first version from sperm detection to the web server**, which the team then extended · in the team: morphology analysis and integration (shared) · final presentation |
 | **Stack** | Python · PyTorch · YOLO11 · ByteTrack · EfficientNet-B3 · Flask |
-| **Highlights** | Motility prediction error 6.90%p — lower than the prior paper on the same public data (7.31%p) · normal rate on real footage 0.5% → 16.3% (into the WHO ≥4% range) · morphology batched, 53.6 s → 1.3 s (same results) · KKITS 2026 paper (first author) · excellence award, design-course showcase (2026-1) |
+| **Highlights** | Motility prediction error 6.90%p — lower than the prior paper on the same public data (7.31%p) · normal rate on real footage 0.5% → 16.3% (found by comparing five methods; into the WHO ≥4% range) · morphology batched, 53.6 s → 1.3 s (same results) · KKITS 2026 paper (first author) · excellence award, design-course showcase (2026-1) |
 | **Review** | Sharing a first version early let teammates go straight to improving their parts, and I learned that showing a working skeleton first makes a team faster. The failed attempts and future work (multi-site clinical validation) went into my first-author paper. |
 | **Code** | **[seed-project](https://github.com/MoriochoRadio/seed-project)** · my earlier solo research [sperm-ai](https://github.com/MoriochoRadio/sperm-ai) |
 
@@ -56,7 +56,7 @@ Now I am building the skills to make service backends with Java, Spring Boot and
 | **Why** | Let patients see and understand their own CT in 3D |
 | **Period · team · role** | Mar–Nov 2025 (two semesters, 28 weeks) · 6 people, then 5 · major course · **semester 1: PM** + CT data collection, helped with preprocessing → **semester 2: QA** (quality, risk, testing) |
 | **Stack** | Python · PyTorch · pydicom · trimesh · PyQt6 · MS Project |
-| **Highlights** | Semester 1: schedule, assignments and deadlines in MS Project; helped turn CT (DICOM) into 3D models · Semester 2: wrote the quality and risk management plans, tested 12 screen functions, checked the model's reported figures · grand prize, Student-Designed Convergence Course (DYC) competition (Dec 2025) · excellence award, design-course showcase (2025-1, my PM semester) |
+| **Highlights** | Semester 1: schedule, assignments and deadlines in MS Project; checked direction with the professor through progress reports; collected CT data; helped turn CT (DICOM) into 3D models · Semester 2: wrote the quality and risk management plans, tested 12 screen functions against the requirements and for usability, checked the model's reported figures, presented at the Student-Designed Convergence Course review (representing the class) · grand prize, Student-Designed Convergence Course (DYC) competition (Dec 2025) · excellence award, design-course showcase (2025-1, my PM semester) |
 | **Review** | As PM with little time, I put AI accuracy and processing logic first and design after it — learning to plan the schedule by weighing priorities; as QA I learned to test through the user's eyes. |
 | **Code** | **[AILungandLiver](https://github.com/MoriochoRadio/AILungandLiver)** (2025-2) · [LungCT3DNoduleAI](https://github.com/MoriochoRadio/LungCT3DNoduleAI) (2025-1) |
 
