@@ -5,7 +5,7 @@
 **병원전산 · 의료IT 소프트웨어를 지향하는 개발자**를 준비하고 있습니다. Java · Spring Boot 백엔드가 중심입니다.<br>
 건양대학교 의료IT공학과 2027년 2월 졸업 예정 (학점 4.3 / 4.5) · AI와 자바(Spring) 풀스택 과정 7기 수강 중 (2026.06 ~ 12, 952시간)
 
-📧 **kim.taekyoung.dev@gmail.com**
+📧 **kim.taekyoung.dev@gmail.com** · [LinkedIn](https://www.linkedin.com/in/taekyoung-kim-181461392/)
 
 설계 교과 팀 프로젝트 6건(2024 ~ 2026, 5개 학기)에서 개발 · PM · QA를 맡으며 요구사항부터 산출물 · 일정 · 시험까지 팀 개발 과정을 직접 겪었고,
 지금은 Java · Spring Boot와 관계형 데이터베이스로 서비스의 백엔드를 만드는 역량을 쌓고 있습니다.
@@ -16,7 +16,7 @@
 
 | 분야 | 기술 | 어디에 썼나 |
 |---|---|---|
-| **언어** | ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![C](https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white) ![C#](https://img.shields.io/badge/C%23-512BD4?logo=dotnet&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-336791) | Java · Python: 뉴스톡 백엔드 · SEED · L-POT, C: 1학년 프로그래밍 수업 · 컴퓨터 학원 10개월, C++: 알고리즘 수업(2025-2, [study-algorithms](https://github.com/MoriochoRadio/study-algorithms)), C#: MedQueue(Xamarin) · 알고리즘 시각화(WPF), SQL: 뉴스톡 MyBatis SQL · SQLD 63회 응시 |
+| **언어** | ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![C](https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white) ![C#](https://img.shields.io/badge/C%23-512BD4?logo=dotnet&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-336791) | Java · Python: 뉴스톡 백엔드 · SEED · L-POT, C: 1학년 프로그래밍 수업 · 컴퓨터 학원 10개월, C++: 알고리즘 수업(2025-2, [study-algorithms](https://github.com/MoriochoRadio/study-algorithms)), C#: MedQueue(Xamarin) · 알고리즘 시각화(WPF), SQL: 뉴스톡 MyBatis SQL · SQLD 합격(2026.12) |
 | **백엔드 · DB** | ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?logo=springboot&logoColor=white) ![MyBatis](https://img.shields.io/badge/MyBatis-B22222) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?logo=mariadb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black) | 뉴스톡 백엔드(화면용 API · JWT 로그인 · DB 설계 · Flyway), Docker Compose로 팀 DB 환경 통일, 수업 Spring Boot 게시판 과제, Firebase(MedQueue · ElderCaringApp · SchoolbusRFID) |
 | **프론트엔드** | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-1572B6?logo=css&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) ![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black) | 수업 과제, 뉴스톡 화면 개선 참여 |
 | **AI · 도구** | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white) | SEED 초기 버전(정자 탐지 ~ Flask 웹 서버) · 형태 분석, ElderCaringApp · SchoolbusRFID(Android), 뉴스톡 팀 저장소 관리 |
@@ -79,7 +79,7 @@
   - KKITS 2026 학술대회 — *Practical Domain Adaptation for Computer-Aided Sperm Analysis: Quality-Aware Video Normalization and Augmentation-Based Morphology Classification* (SEED)
   - 대한전자공학회 2025 추계학술대회 — AI 식품 비전검사기를 위한 데이터 수집 설계와 구현: 건빵 사례 연구
 - **수상** — 학생설계융합수업(DYC) 경진대회 **대상**(L-POT, 2025.12) · AI × Design Thinking 캠프 **금상**(2025.06) · 설계교과목 성과전시회 우수상 3회(MedQueue · L-POT · SEED) · 병원임상데이터 AI 기초 교육 장려상(2025.07)
-- **자격** — 정보처리기사 · SQLD(63회 가채점 합격 · 2026.12.04 발표 예정) · TOEIC 905점 · 네이버클라우드 자격(NCA) · TOPCIT 수준 3 · 빅데이터실무활용능력 1급
+- **자격** — 정보처리기사 · SQLD(2026.12) · TOEIC 905점 · 네이버클라우드 자격(NCA) · TOPCIT 수준 3 · 빅데이터실무활용능력 1급
 
 ---
 

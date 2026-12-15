@@ -5,7 +5,7 @@
 Preparing to work as a **software developer for hospital information systems and medical IT**, with Java · Spring Boot backend as my core.<br>
 Dept. of Medical IT Engineering, Konyang University — expected graduation Feb 2027 (GPA 4.3 / 4.5) · AI & Java (Spring) Full-Stack Course, 7th cohort (Jun–Dec 2026, 952 hours)
 
-📧 **kim.taekyoung.dev@gmail.com**
+📧 **kim.taekyoung.dev@gmail.com** · [LinkedIn](https://www.linkedin.com/in/taekyoung-kim-181461392/)
 
 Across six team design projects (2024–2026, five semesters) I worked as developer, PM and QA and went through the whole team process myself — from requirements to deliverables, schedules and testing.
 Now I am building the skills to make service backends with Java, Spring Boot and relational databases.
@@ -16,7 +16,7 @@ Now I am building the skills to make service backends with Java, Spring Boot and
 
 | Area | Tools | Where I used them |
 |---|---|---|
-| **Languages** | ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![C](https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white) ![C#](https://img.shields.io/badge/C%23-512BD4?logo=dotnet&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-336791) | Java · Python: NewsTalk backend · SEED · L-POT; C: first-year programming class and 10 months at a coding academy; C++: algorithms course (2025-2, [study-algorithms](https://github.com/MoriochoRadio/study-algorithms)); C#: MedQueue (Xamarin) and algorithm visualizations (WPF); SQL: NewsTalk MyBatis SQL, sat SQLD round 63 |
+| **Languages** | ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![C](https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white) ![C#](https://img.shields.io/badge/C%23-512BD4?logo=dotnet&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-336791) | Java · Python: NewsTalk backend · SEED · L-POT; C: first-year programming class and 10 months at a coding academy; C++: algorithms course (2025-2, [study-algorithms](https://github.com/MoriochoRadio/study-algorithms)); C#: MedQueue (Xamarin) and algorithm visualizations (WPF); SQL: NewsTalk MyBatis SQL, SQLD certified (Dec 2026) |
 | **Backend · DB** | ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?logo=springboot&logoColor=white) ![MyBatis](https://img.shields.io/badge/MyBatis-B22222) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?logo=mariadb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black) | NewsTalk backend (screen APIs, JWT login, DB design, Flyway), one-command team DB setup with Docker Compose, Spring Boot board assignment in class, Firebase (MedQueue · ElderCaringApp · SchoolbusRFID) |
 | **Frontend** | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-1572B6?logo=css&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) ![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black) | Class assignments, helped improve NewsTalk screens |
 | **AI · tools** | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white) | SEED first version (sperm detection to Flask web server) and morphology analysis, ElderCaringApp · SchoolbusRFID (Android), managed the NewsTalk team repository |
@@ -79,7 +79,7 @@ Now I am building the skills to make service backends with Java, Spring Boot and
   - KKITS 2026 conference — *Practical Domain Adaptation for Computer-Aided Sperm Analysis: Quality-Aware Video Normalization and Augmentation-Based Morphology Classification* (SEED)
   - IEIE 2025 Fall Conference — Data collection design and implementation for an AI food vision inspector: a hardtack case study
 - **Awards** — Grand prize, Student-Designed Convergence Course (DYC) competition (L-POT, Dec 2025) · Gold, AI × Design Thinking Camp (Jun 2025) · excellence award at the design-course showcase three times (MedQueue, L-POT, SEED) · encouragement award, hospital clinical data AI basics course (Jul 2025)
-- **Certifications** — Engineer Information Processing · SQLD (provisional self-score pass, round 63 · results Dec 4, 2026) · TOEIC 905 · NAVER Cloud Platform Certified Associate · TOPCIT level 3 · Big Data Practical Skills level 1
+- **Certifications** — Engineer Information Processing · SQLD (Dec 2026) · TOEIC 905 · NAVER Cloud Platform Certified Associate · TOPCIT level 3 · Big Data Practical Skills level 1
 
 ---
 
