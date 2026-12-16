@@ -25,6 +25,7 @@
 
 | 프로젝트 | 무엇을 만들었나 | 맡은 일 | 결과 |
 |---|---|---|---|
+| **[MediCode](https://github.com/MoriochoRadio/medicode)**<br><sub>2026.11 ~ 12 · 4인</sub> | 병원 약 목록의 보험코드를 공식 자료(심평원 표준코드 · 식약처 공지)와 맞춰 보고, 바꾼 과정을 승인과 이력으로 남기는 웹 서비스<br><sub>Java · Spring Boot · Spring Batch · MyBatis · MariaDB</sub> | 기본 기능 베이스라인 구현(요구사항 31개) · DB 설계 · 실데이터 검증 · GitHub 관리 | 정기입찰 1,803개 중 97.6% 자동 연결<br>표준코드 31만 행 Spring Batch 적재<br>자동 테스트 204개 · 실데이터 통합테스트 35/36 |
 | **[SEED](https://github.com/MoriochoRadio/seed-project)**<br><sub>2026.03 ~ 06 · 5인</sub> | 비싼 장비 없이 같은 정자의 운동성 · 형태를 함께 WHO 기준과 비교하는 AI 분석 웹 시스템<br><sub>Python · PyTorch · YOLO11 · Flask</sub> | 형태 분석 모델 · 모듈 통합(공동), 초기 버전을 먼저 만들어 팀에 공유 | 운동성 예측 오차 6.90%p(목표 7.0%p 이하 달성)<br>KKITS 2026 논문 발표(제1저자)<br>성과전시회 우수상 |
 | **[L-POT](https://github.com/MoriochoRadio/AILungandLiver)**<br><sub>2025.03 ~ 11 · 6인 → 5인</sub> | 간 · 폐 CT를 3D로 재구성하고 결절 의심 부위를 표시하는 진단 보조 프로그램<br><sub>Python · PyTorch · pydicom · PyQt6</sub> | 1학기 PM(일정 · 담당 관리)<br>2학기 QA(품질 · 위험 · 시험) | 학생설계융합수업 경진대회 대상<br>성과전시회 우수상 |
 | **[뉴스톡](https://github.com/MoriochoRadio/newstalk)**<br><sub>2026.10 ~ 11 · 4인</sub> | 뉴스 · 공시를 AI로 요약해 관련 종목을 근거 문장과 함께 보여 주는 웹 서비스<br><sub>Java · Spring Boot · MyBatis · MariaDB · Docker</sub> | 백엔드 · DB 설계 · 화면용 API · GitHub 관리 | Docker · Flyway로 팀원 PC의 DB 환경 통일<br>GitHub Actions로 합치기 전 자동 검사 |
