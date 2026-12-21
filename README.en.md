@@ -5,7 +5,7 @@
 **A Java · Spring Boot backend developer aiming at hospital information systems and medical IT.**
 
 - 🎓 Dept. of Medical IT Engineering, Konyang University — expected graduation Feb 2027 (GPA 4.3 / 4.5)
-- 💻 AI & Java (Spring) Full-Stack Course, 7th cohort (Jun–Dec 2026, 952 hours)
+- 💻 Completed the AI & Java (Spring) Full-Stack Course, 7th cohort (Jun–Dec 2026, 952 hours)
 - 📜 Engineer Information Processing · SQLD · TOEIC 905
 - 📧 kim.taekyoung.dev@gmail.com · [LinkedIn](https://www.linkedin.com/in/taekyoung-kim-181461392/)
 
@@ -28,7 +28,7 @@
 | **[MediCode](https://github.com/MoriochoRadio/medicode)**<br><sub>Nov–Dec 2026 · 4 people</sub> | A web service that checks a hospital drug list's insurance codes against official data (HIRA standard codes, MFDS notices) and keeps every code change as a proposal, approval and history<br><sub>Java · Spring Boot · Spring Batch · MyBatis · MariaDB</sub> | Built the baseline of all 31 requirements · DB design · real-data verification · GitHub management | 97.6% of 1,803 tender items linked automatically<br>310k-row standard code load with Spring Batch<br>204 automated tests · real-data integration test 35/36 |
 | **[SEED](https://github.com/MoriochoRadio/seed-project)**<br><sub>Mar–Jun 2026 · 5 people</sub> | An AI web system that analyzes the motility and morphology of the same sperm together against WHO criteria, without expensive equipment<br><sub>Python · PyTorch · YOLO11 · Flask</sub> | Morphology model · module integration (shared); built an early version first and shared it with the team | Motility prediction error 6.90%p (met the 7.0%p target)<br>KKITS 2026 paper (first author)<br>Design-course showcase excellence award |
 | **[L-POT](https://github.com/MoriochoRadio/AILungandLiver)**<br><sub>Mar–Nov 2025 · 6 → 5 people</sub> | A diagnostic aid that rebuilds liver and lung CT in 3D and marks suspected nodules<br><sub>Python · PyTorch · pydicom · PyQt6</sub> | Semester 1: PM (schedule, assignments)<br>Semester 2: QA (quality, risk, testing) | Grand prize, Student-Designed Convergence Course competition<br>Design-course showcase excellence award |
-| **[NewsTalk](https://github.com/MoriochoRadio/newstalk)**<br><sub>Oct–Nov 2026 · 4 people</sub> | A web service that summarizes news and disclosures with AI and shows related stocks with the supporting sentences<br><sub>Java · Spring Boot · MyBatis · MariaDB · Docker</sub> | Backend · DB design · screen APIs · GitHub management | Same DB setup on every member's PC with Docker · Flyway<br>Automatic checks before merging with GitHub Actions |
+| **[NewsTalk](https://github.com/MoriochoRadio/newstalk)**<br><sub>Oct–Nov 2026 · 4 people</sub> | A web service that summarizes news and disclosures with AI and shows related stocks with the supporting sentences<br><sub>Java · Spring Boot · MyBatis · MariaDB · Docker</sub> | Backend · DB design · screen APIs · GitHub management | Same DB setup on every member's PC with Docker · Flyway<br>Automatic checks before merging with GitHub Actions<br>Excellence Award, course project presentation |
 
 <br>
 
@@ -54,6 +54,8 @@
 
 | Date | Award | Project |
 |---|---|---|
+| 2026.12.11 | 2026 Digital Core Practical Talent Training, Project Presentation, **Excellence Award**<br><sub>AI & Java (Spring) Full-Stack Course · Hankyung.com</sub> | NewsTalk |
+| 2026.12.11 | 2026 Digital Core Practical Talent Training, **Model Trainee Award**<br><sub>AI & Java (Spring) Full-Stack Course · Hankyung.com</sub> | |
 | 2026.07.02 | 2026-1 Design-Course Showcase, **Excellence Award** | SEED |
 | 2025.12.02 | 2025-2 Student-Designed Convergence Course (DYC) Project Competition, **Grand Prize** | L-POT |
 | 2025.07.11 | Hospital Clinical Data AI Basics Course, **Encouragement Award** | |
