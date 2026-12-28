@@ -61,7 +61,7 @@
 | 2025.07.11 | Hospital Clinical Data AI Basics Course, **Encouragement Award** | |
 | 2025.07.08 | 2025-1 Design-Course Showcase, **Excellence Award** | L-POT (semester I was PM) |
 | 2025.06.27 | 2025 Chungcheong AI × Design Thinking Camp, **Gold** | |
-| 2024.08.19 | 2024-1 Design-Course Showcase, **Excellence Award** | MedQueue |
+| 2024.06.21 | 2024-1 Design-Course Showcase, **Excellence Award** | MedQueue |
 
 <br>
 
