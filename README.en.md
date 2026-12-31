@@ -2,7 +2,7 @@
 
 🇰🇷 [한국어](README.md) · 🇬🇧 English
 
-**A Java · Spring Boot backend developer aiming at hospital information systems and medical IT.**
+**A software developer who has built web services, AI video analysis and mobile apps.**
 
 - 🎓 Dept. of Medical IT Engineering, Konyang University — expected graduation Feb 2027 (GPA 4.3 / 4.5)
 - 💻 Completed the AI & Java (Spring) Full-Stack Course, 7th cohort (Jun–Dec 2026, 952 hours)
